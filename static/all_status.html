@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>All Status</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <button id="showBtn">Show Status</button>
+    <table border="1" id="statusTable" style="margin-top:20px; width:100%;">
+        <thead>
+            <tr><th>Item</th><th>Life Remaining</th><th>Status</th></tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script>
+        $('#showBtn').click(function(){
+            $.post('http://127.0.0.1:5001/process_all', function(data){
+                $('#tableBody').empty();
+                data.forEach(item => {
+                    $('#tableBody').append(`<tr>
+                        <td>${item.item_name}</td>
+                        <td>${item.life_remaining.toFixed(2)}</td>
+                        <td>${item.status || 'Processing...'}</td>
+                    </tr>`);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

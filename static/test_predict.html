@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prediction Tool</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        .input-group { margin-bottom: 15px; }
+        label { display: block; font-weight: bold; } /* Labels above inputs */
+    </style>
+</head>
+<body>
+    <h2>Predict Life Remaining</h2>
+    <form id="predForm">
+        <div class="input-group">
+            <label>Item Name</label>
+            <input type="text" id="itemName" value="apple">
+        </div>
+        <div class="input-group">
+            <label>Type</label>
+            <input type="text" id="itemType" value="fruit">
+        </div>
+        <div class="input-group">
+            <label>Old Temp</label>
+            <input type="number" id="oldTemp" value="10">
+        </div>
+        <div class="input-group">
+            <label>New Temp</label>
+            <input type="number" id="newTemp" value="25">
+        </div>
+        <div class="input-group">
+            <label>Humidity</label>
+            <input type="number" id="humidity" value="60">
+        </div>
+        <div class="input-group">
+            <label>Initial Life</label>
+            <input type="number" id="initialLife" value="10">
+        </div>
+        <div class="input-group">
+            <label>Spike duration (sec)</label>
+            <input type="number" id="spikeTime" value="86400">
+        </div>
+        <button type="submit">Predict</button>
+    </form>
+
+    <h3 id="resultDisplay">Result: --</h3>
+
+    <script>
+        $('#predForm').submit(function(e){
+            e.preventDefault();
+            var data = {
+                item_name: $('#itemName').val(),
+                type: $('#itemType').val(),
+                old_temp: parseFloat($('#oldTemp').val()),
+                new_temp: parseFloat($('#newTemp').val()),
+                humidity: parseFloat($('#humidity').val()),
+                initial_life: parseFloat($('#initialLife').val()),
+                time_before_time_in_between: parseFloat($('#spikeTime').val())
+            };
+
+            $.ajax({
+                url: 'http://127.0.0.1:5000/predict',
+                type: 'POST',
+                contentType: 'application/json',
+                data: JSON.stringify(data),
+                success: function(res){
+                    // Update the text specifically
+                    $('#resultDisplay').text('Life Remaining: ' + res.life_remaining.toFixed(2) + ' days');
+                },
+                error: function(err){
+                    console.log(err);
+                    $('#resultDisplay').text('Error: Check console.');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
