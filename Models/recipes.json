@@ -1,0 +1,242 @@
+[
+  {
+    "recipe_id":1,
+    "dish_name":"Tabbouleh",
+    "category":"Side Dish",
+    "ingredient_list":[
+      "parsley",
+      "tomato",
+      "bulgur"
+    ],
+    "ingredient_str":"parsley tomato bulgur"
+  },
+  {
+    "recipe_id":2,
+    "dish_name":"Fattoush",
+    "category":"Side Dish",
+    "ingredient_list":[
+      "lettuce",
+      "tomato",
+      "pita bread"
+    ],
+    "ingredient_str":"lettuce tomato pita_bread"
+  },
+  {
+    "recipe_id":3,
+    "dish_name":"Hummus",
+    "category":"Appetizer",
+    "ingredient_list":[
+      "chickpeas",
+      "tahini",
+      "lemon juice"
+    ],
+    "ingredient_str":"chickpeas tahini lemon_juice"
+  },
+  {
+    "recipe_id":4,
+    "dish_name":"Baba Ghanoush",
+    "category":"Appetizer",
+    "ingredient_list":[
+      "eggplant",
+      "tahini",
+      "garlic"
+    ],
+    "ingredient_str":"eggplant tahini garlic"
+  },
+  {
+    "recipe_id":5,
+    "dish_name":"Kibbeh",
+    "category":"Main Dish",
+    "ingredient_list":[
+      "minced meat",
+      "bulgur",
+      "onion"
+    ],
+    "ingredient_str":"minced_meat bulgur onion"
+  },
+  {
+    "recipe_id":6,
+    "dish_name":"Falafel",
+    "category":"Snack",
+    "ingredient_list":[
+      "chickpeas",
+      "garlic",
+      "parsley"
+    ],
+    "ingredient_str":"chickpeas garlic parsley"
+  },
+  {
+    "recipe_id":7,
+    "dish_name":"Shawarma Chicken",
+    "category":"Main Dish",
+    "ingredient_list":[
+      "chicken",
+      "garlic sauce",
+      "pita bread"
+    ],
+    "ingredient_str":"chicken garlic_sauce pita_bread"
+  },
+  {
+    "recipe_id":8,
+    "dish_name":"Shawarma Meat",
+    "category":"Main Dish",
+    "ingredient_list":[
+      "beef",
+      "onion",
+      "pita bread"
+    ],
+    "ingredient_str":"beef onion pita_bread"
+  },
+  {
+    "recipe_id":9,
+    "dish_name":"Manakish Zaatar",
+    "category":"Breakfast",
+    "ingredient_list":[
+      "flour",
+      "zaatar",
+      "olive oil"
+    ],
+    "ingredient_str":"flour zaatar olive_oil"
+  },
+  {
+    "recipe_id":10,
+    "dish_name":"Manakish Cheese",
+    "category":"Breakfast",
+    "ingredient_list":[
+      "flour",
+      "cheese",
+      "olive oil"
+    ],
+    "ingredient_str":"flour cheese olive_oil"
+  },
+  {
+    "recipe_id":11,
+    "dish_name":"Mjadara",
+    "category":"Main Dish",
+    "ingredient_list":[
+      "lentils",
+      "rice",
+      "onion",
+      "olive oil",
+      "cumin"
+    ],
+    "ingredient_str":"lentils rice onion olive_oil cumin"
+  },
+  {
+    "recipe_id":12,
+    "dish_name":"Warak Enab",
+    "category":"Main Dish",
+    "ingredient_list":[
+      "grape leaves",
+      "rice",
+      "minced meat",
+      "tomato",
+      "lemon juice"
+    ],
+    "ingredient_str":"grape_leaves rice minced_meat tomato lemon_juice"
+  },
+  {
+    "recipe_id":13,
+    "dish_name":"Kafta",
+    "category":"Main Dish",
+    "ingredient_list":[
+      "minced meat",
+      "onion",
+      "parsley",
+      "cumin",
+      "cinnamon"
+    ],
+    "ingredient_str":"minced_meat onion parsley cumin cinnamon"
+  },
+  {
+    "recipe_id":14,
+    "dish_name":"Loubieh",
+    "category":"Side Dish",
+    "ingredient_list":[
+      "green beans",
+      "tomato",
+      "garlic",
+      "olive oil",
+      "onion"
+    ],
+    "ingredient_str":"green_beans tomato garlic olive_oil onion"
+  },
+  {
+    "recipe_id":15,
+    "dish_name":"Fatteh",
+    "category":"Appetizer",
+    "ingredient_list":[
+      "chickpeas",
+      "pita bread",
+      "yogurt",
+      "tahini",
+      "garlic"
+    ],
+    "ingredient_str":"chickpeas pita_bread yogurt tahini garlic"
+  },
+  {
+    "recipe_id":16,
+    "dish_name":"Sambousek",
+    "category":"Snack",
+    "ingredient_list":[
+      "flour",
+      "minced meat",
+      "onion",
+      "olive oil",
+      "cinnamon"
+    ],
+    "ingredient_str":"flour minced_meat onion olive_oil cinnamon"
+  },
+  {
+    "recipe_id":17,
+    "dish_name":"Knefeh",
+    "category":"Breakfast",
+    "ingredient_list":[
+      "cheese",
+      "semolina",
+      "butter",
+      "sugar syrup",
+      "rose water"
+    ],
+    "ingredient_str":"cheese semolina butter sugar_syrup rose_water"
+  },
+  {
+    "recipe_id":18,
+    "dish_name":"Shish Tawook",
+    "category":"Main Dish",
+    "ingredient_list":[
+      "chicken",
+      "yogurt",
+      "garlic",
+      "lemon juice",
+      "olive oil"
+    ],
+    "ingredient_str":"chicken yogurt garlic lemon_juice olive_oil"
+  },
+  {
+    "recipe_id":19,
+    "dish_name":"Laban Immo",
+    "category":"Main Dish",
+    "ingredient_list":[
+      "lamb",
+      "yogurt",
+      "rice",
+      "garlic",
+      "coriander"
+    ],
+    "ingredient_str":"lamb yogurt rice garlic coriander"
+  },
+  {
+    "recipe_id":20,
+    "dish_name":"Moutabal",
+    "category":"Appetizer",
+    "ingredient_list":[
+      "eggplant",
+      "tahini",
+      "lemon juice",
+      "garlic",
+      "pomegranate"
+    ],
+    "ingredient_str":"eggplant tahini lemon_juice garlic pomegranate"
+  }
+]
